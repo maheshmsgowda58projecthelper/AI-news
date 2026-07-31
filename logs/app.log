@@ -1,0 +1,278 @@
+2026-07-30 15:59:37,889 | INFO | database.py | __init__ | Initializing database.
+2026-07-30 16:00:12,018 | INFO | news_fetcher.py | fetch_news | Fetching 10 'Artificial Intelligence' news articles.
+2026-07-30 16:00:16,822 | INFO | news_fetcher.py | fetch_news | Fetched 10 news articles.
+2026-07-30 16:00:18,009 | INFO | summarizer.py | generate | Generating newsletter using Groq.
+2026-07-30 16:00:22,009 | INFO | summarizer.py | generate | Newsletter generated successfully.
+2026-07-30 16:00:28,548 | INFO | pdf_generator.py | generate | Generating newsletter PDF.
+2026-07-30 16:00:28,640 | INFO | pdf_generator.py | generate | PDF generated successfully: newsletter_20260730_160028.pdf
+2026-07-30 16:00:28,658 | INFO | database.py | save_newsletter | Newsletter saved to database.
+2026-07-30 16:00:44,707 | INFO | email_sender.py | send_email | Sending email to ravishankarr925@gmail.com
+2026-07-30 16:00:49,589 | INFO | email_sender.py | send_email | Email sent successfully to ravishankarr925@gmail.com
+2026-07-30 16:00:49,597 | INFO | email_sender.py | send_email | Sending email to pavantkkumar05@gmail.com
+2026-07-30 16:00:53,877 | INFO | email_sender.py | send_email | Email sent successfully to pavantkkumar05@gmail.com
+2026-07-30 16:00:53,884 | INFO | email_sender.py | send_email | Sending email to maheshmsgowda5555@gmail.com
+2026-07-30 16:00:57,784 | INFO | email_sender.py | send_email | Email sent successfully to maheshmsgowda5555@gmail.com
+2026-07-30 16:00:57,790 | INFO | email_sender.py | send_email | Sending email to vfvrrvrb@gmail.com
+2026-07-30 16:01:02,390 | INFO | email_sender.py | send_email | Email sent successfully to vfvrrvrb@gmail.com
+2026-07-30 16:01:02,397 | INFO | email_sender.py | send_email | Sending email to sdcderfere@gma.com
+2026-07-30 16:01:06,384 | INFO | email_sender.py | send_email | Email sent successfully to sdcderfere@gma.com
+2026-07-30 16:01:06,390 | INFO | email_sender.py | send_email | Sending email to sdcderfere@gai.com
+2026-07-30 16:01:10,582 | INFO | email_sender.py | send_email | Email sent successfully to sdcderfere@gai.com
+2026-07-30 16:01:10,588 | INFO | email_sender.py | send_email | Sending email to maheshmsgowdwefefrtgtrhtyhtyhta5555@gmail.com
+2026-07-30 16:01:15,088 | INFO | email_sender.py | send_email | Email sent successfully to maheshmsgowdwefefrtgtrhtyhtyhta5555@gmail.com
+2026-07-30 16:01:15,094 | INFO | email_sender.py | send_email | Sending email to dbdjvbdssvd@gmail.com
+2026-07-30 16:01:19,091 | INFO | email_sender.py | send_email | Email sent successfully to dbdjvbdssvd@gmail.com
+2026-07-30 16:01:19,096 | INFO | email_sender.py | send_email | Sending email to dbdjvbdvd@gmail.com
+2026-07-30 16:01:23,177 | INFO | email_sender.py | send_email | Email sent successfully to dbdjvbdvd@gmail.com
+2026-07-30 16:02:35,513 | INFO | news_fetcher.py | fetch_news | Fetching 10 'Artificial Intelligence' news articles.
+2026-07-30 16:02:37,214 | INFO | news_fetcher.py | fetch_news | Fetched 10 news articles.
+2026-07-30 16:02:37,716 | INFO | summarizer.py | generate | Generating newsletter using Groq.
+2026-07-30 16:02:40,493 | INFO | summarizer.py | generate | Newsletter generated successfully.
+2026-07-30 16:02:49,744 | INFO | pdf_generator.py | generate | Generating newsletter PDF.
+2026-07-30 16:02:49,867 | INFO | pdf_generator.py | generate | PDF generated successfully: newsletter_20260730_160249.pdf
+2026-07-30 16:02:49,912 | INFO | database.py | save_newsletter | Newsletter saved to database.
+2026-07-30 16:03:02,938 | INFO | email_sender.py | send_email | Sending email to ravishankarr925@gmail.com
+2026-07-30 16:03:07,423 | INFO | email_sender.py | send_email | Email sent successfully to ravishankarr925@gmail.com
+2026-07-30 16:03:07,428 | INFO | email_sender.py | send_email | Sending email to pavantkkumar05@gmail.com
+2026-07-30 16:03:12,234 | INFO | email_sender.py | send_email | Email sent successfully to pavantkkumar05@gmail.com
+2026-07-30 16:03:12,241 | INFO | email_sender.py | send_email | Sending email to maheshmsgowda5555@gmail.com
+2026-07-30 16:03:16,639 | INFO | email_sender.py | send_email | Email sent successfully to maheshmsgowda5555@gmail.com
+2026-07-30 16:03:16,645 | INFO | email_sender.py | send_email | Sending email to vfvrrvrb@gmail.com
+2026-07-30 16:03:20,839 | INFO | email_sender.py | send_email | Email sent successfully to vfvrrvrb@gmail.com
+2026-07-30 16:03:20,845 | INFO | email_sender.py | send_email | Sending email to sdcderfere@gma.com
+2026-07-30 16:03:25,444 | INFO | email_sender.py | send_email | Email sent successfully to sdcderfere@gma.com
+2026-07-30 16:03:25,451 | INFO | email_sender.py | send_email | Sending email to sdcderfere@gai.com
+2026-07-30 16:03:29,950 | INFO | email_sender.py | send_email | Email sent successfully to sdcderfere@gai.com
+2026-07-30 16:03:29,958 | INFO | email_sender.py | send_email | Sending email to maheshmsgowdwefefrtgtrhtyhtyhta5555@gmail.com
+2026-07-30 16:03:33,945 | INFO | email_sender.py | send_email | Email sent successfully to maheshmsgowdwefefrtgtrhtyhtyhta5555@gmail.com
+2026-07-30 16:03:33,951 | INFO | email_sender.py | send_email | Sending email to dbdjvbdssvd@gmail.com
+2026-07-30 16:03:38,272 | INFO | email_sender.py | send_email | Email sent successfully to dbdjvbdssvd@gmail.com
+2026-07-30 16:03:38,278 | INFO | email_sender.py | send_email | Sending email to dbdjvbdvd@gmail.com
+2026-07-30 16:03:42,311 | INFO | email_sender.py | send_email | Email sent successfully to dbdjvbdvd@gmail.com
+2026-07-30 16:04:01,930 | INFO | database.py | delete_subscriber | Subscriber deleted: 1
+2026-07-30 16:04:19,970 | INFO | scheduler.py | update_schedule | Scheduler updated to 21:15.
+2026-07-30 16:04:20,018 | INFO | scheduler.py | start | Automatic scheduler started at 21:15.
+2026-07-30 16:05:11,449 | INFO | scheduler.py | update_schedule | Scheduler updated to 16:06.
+2026-07-30 16:06:00,012 | INFO | scheduler.py | send_daily_newsletter | Running Scheduled Newsletter Job...
+2026-07-30 16:06:00,020 | INFO | scheduler.py | send_daily_newsletter | Topic: Artificial Intelligence
+2026-07-30 16:06:00,021 | INFO | scheduler.py | send_daily_newsletter | Articles: 8
+2026-07-30 16:06:00,021 | INFO | news_fetcher.py | fetch_news | Fetching 8 'Artificial Intelligence' news articles.
+2026-07-30 16:06:01,710 | INFO | news_fetcher.py | fetch_news | Fetched 8 news articles.
+2026-07-30 16:06:02,174 | INFO | summarizer.py | generate | Generating newsletter using Groq.
+2026-07-30 16:06:04,681 | INFO | summarizer.py | generate | Newsletter generated successfully.
+2026-07-30 16:06:04,682 | INFO | pdf_generator.py | generate | Generating newsletter PDF.
+2026-07-30 16:06:04,730 | INFO | pdf_generator.py | generate | PDF generated successfully: newsletter_20260730_160604.pdf
+2026-07-30 16:06:04,739 | INFO | database.py | save_newsletter | Newsletter saved to database.
+2026-07-30 16:06:04,781 | INFO | email_sender.py | send_email | Sending email to ravishankarr925@gmail.com
+2026-07-30 16:06:09,186 | INFO | email_sender.py | send_email | Email sent successfully to ravishankarr925@gmail.com
+2026-07-30 16:06:09,187 | INFO | scheduler.py | send_daily_newsletter | Email Sent : ravishankarr925@gmail.com
+2026-07-30 16:06:09,190 | INFO | email_sender.py | send_email | Sending email to pavantkkumar05@gmail.com
+2026-07-30 16:06:13,180 | INFO | email_sender.py | send_email | Email sent successfully to pavantkkumar05@gmail.com
+2026-07-30 16:06:13,180 | INFO | scheduler.py | send_daily_newsletter | Email Sent : pavantkkumar05@gmail.com
+2026-07-30 16:06:13,183 | INFO | email_sender.py | send_email | Sending email to maheshmsgowda5555@gmail.com
+2026-07-30 16:06:17,276 | INFO | email_sender.py | send_email | Email sent successfully to maheshmsgowda5555@gmail.com
+2026-07-30 16:06:17,276 | INFO | scheduler.py | send_daily_newsletter | Email Sent : maheshmsgowda5555@gmail.com
+2026-07-30 16:06:17,280 | INFO | email_sender.py | send_email | Sending email to vfvrrvrb@gmail.com
+2026-07-30 16:06:21,474 | INFO | email_sender.py | send_email | Email sent successfully to vfvrrvrb@gmail.com
+2026-07-30 16:06:21,474 | INFO | scheduler.py | send_daily_newsletter | Email Sent : vfvrrvrb@gmail.com
+2026-07-30 16:06:21,478 | INFO | email_sender.py | send_email | Sending email to sdcderfere@gma.com
+2026-07-30 16:06:25,468 | INFO | email_sender.py | send_email | Email sent successfully to sdcderfere@gma.com
+2026-07-30 16:06:25,468 | INFO | scheduler.py | send_daily_newsletter | Email Sent : sdcderfere@gma.com
+2026-07-30 16:06:25,472 | INFO | email_sender.py | send_email | Sending email to sdcderfere@gai.com
+2026-07-30 16:06:29,359 | INFO | email_sender.py | send_email | Email sent successfully to sdcderfere@gai.com
+2026-07-30 16:06:29,359 | INFO | scheduler.py | send_daily_newsletter | Email Sent : sdcderfere@gai.com
+2026-07-30 16:06:29,362 | INFO | email_sender.py | send_email | Sending email to maheshmsgowdwefefrtgtrhtyhtyhta5555@gmail.com
+2026-07-30 16:06:33,454 | INFO | email_sender.py | send_email | Email sent successfully to maheshmsgowdwefefrtgtrhtyhtyhta5555@gmail.com
+2026-07-30 16:06:33,454 | INFO | scheduler.py | send_daily_newsletter | Email Sent : maheshmsgowdwefefrtgtrhtyhtyhta5555@gmail.com
+2026-07-30 16:06:33,457 | INFO | email_sender.py | send_email | Sending email to dbdjvbdssvd@gmail.com
+2026-07-30 16:06:37,448 | INFO | email_sender.py | send_email | Email sent successfully to dbdjvbdssvd@gmail.com
+2026-07-30 16:06:37,449 | INFO | scheduler.py | send_daily_newsletter | Email Sent : dbdjvbdssvd@gmail.com
+2026-07-30 16:06:37,586 | INFO | scheduler.py | send_daily_newsletter | Scheduler completed. Status=Success, Sent=8, Failed=0
+2026-07-30 16:53:44,445 | INFO | database.py | __init__ | Initializing database.
+2026-07-30 16:53:44,487 | INFO | scheduler.py | update_schedule | Scheduler updated to 16:06.
+2026-07-30 16:53:44,551 | INFO | scheduler.py | start | Automatic scheduler started at 16:06.
+2026-07-30 16:53:52,314 | INFO | database.py | __init__ | Initializing database.
+2026-07-30 16:53:52,334 | INFO | scheduler.py | update_schedule | Scheduler updated to 16:06.
+2026-07-30 16:53:52,398 | INFO | scheduler.py | start | Automatic scheduler started at 16:06.
+2026-07-30 16:56:26,736 | INFO | scheduler.py | stop | Automatic Scheduler Stopped. 
+2026-07-30 16:56:30,218 | INFO | news_fetcher.py | fetch_news | Fetching 10 'Artificial Intelligence' news articles.
+2026-07-30 16:56:34,744 | INFO | news_fetcher.py | fetch_news | Fetched 10 news articles.
+2026-07-30 16:56:35,600 | INFO | summarizer.py | generate | Generating newsletter using Groq.
+2026-07-30 16:56:39,406 | INFO | summarizer.py | generate | Newsletter generated successfully.
+2026-07-30 16:57:04,486 | INFO | pdf_generator.py | generate | Generating newsletter PDF.
+2026-07-30 16:57:04,593 | INFO | pdf_generator.py | generate | PDF generated successfully: newsletter_20260730_165704.pdf
+2026-07-30 16:57:04,611 | INFO | database.py | save_newsletter | Newsletter saved to database.
+2026-07-30 19:29:25,579 | INFO | database.py | __init__ | Initializing database.
+2026-07-30 19:29:43,662 | INFO | news_fetcher.py | fetch_news | Fetching 10 'Artificial Intelligence' news articles.
+2026-07-30 19:29:50,264 | INFO | news_fetcher.py | fetch_news | Fetched 10 news articles.
+2026-07-30 19:29:51,511 | INFO | summarizer.py | generate | Generating newsletter using Groq.
+2026-07-30 19:29:58,589 | INFO | summarizer.py | generate | Newsletter generated successfully.
+2026-07-30 19:29:58,589 | INFO | summarizer.py | _clean_response | Newsletter cleaned successfully.
+2026-07-30 19:30:04,315 | INFO | pdf_generator.py | generate | PDF generated successfully: C:\Users\mahes\Desktop\DATA sceience\Agentic AI\Agentic AI projects\AI-Tech-News\generated\pdfs\newsletter_20260730_193004.pdf
+2026-07-30 19:30:04,323 | ERROR | error_handler.py | handle_error | Failed to generate PDF.
+Traceback (most recent call last):
+  File "C:\Users\mahes\Desktop\DATA sceience\Agentic AI\Agentic AI projects\AI-Tech-News\components\mode_switch.py", line 309, in show_mode_switch
+    db.save_newsletter(
+  File "C:\Users\mahes\Desktop\DATA sceience\Agentic AI\Agentic AI projects\AI-Tech-News\backend\database.py", line 374, in save_newsletter
+    cursor.execute(
+sqlite3.ProgrammingError: Error binding parameter 6: type 'tuple' is not supported
+2026-07-30 19:30:04,331 | ERROR | error_handler.py | handle_error | Unable to read PDF.
+Traceback (most recent call last):
+  File "C:\Users\mahes\Desktop\DATA sceience\Agentic AI\Agentic AI projects\AI-Tech-News\components\mode_switch.py", line 360, in show_mode_switch
+    with open(
+         ^^^^^
+TypeError: expected str, bytes or os.PathLike object, not tuple
+2026-07-30 19:31:27,731 | INFO | pdf_generator.py | generate | PDF generated successfully: C:\Users\mahes\Desktop\DATA sceience\Agentic AI\Agentic AI projects\AI-Tech-News\generated\pdfs\newsletter_20260730_193127.pdf
+2026-07-30 19:31:27,737 | ERROR | error_handler.py | handle_error | Failed to generate PDF.
+Traceback (most recent call last):
+  File "C:\Users\mahes\Desktop\DATA sceience\Agentic AI\Agentic AI projects\AI-Tech-News\components\mode_switch.py", line 309, in show_mode_switch
+    db.save_newsletter(
+  File "C:\Users\mahes\Desktop\DATA sceience\Agentic AI\Agentic AI projects\AI-Tech-News\backend\database.py", line 374, in save_newsletter
+    cursor.execute(
+sqlite3.ProgrammingError: Error binding parameter 6: type 'tuple' is not supported
+2026-07-30 19:31:27,740 | ERROR | error_handler.py | handle_error | Unable to read PDF.
+Traceback (most recent call last):
+  File "C:\Users\mahes\Desktop\DATA sceience\Agentic AI\Agentic AI projects\AI-Tech-News\components\mode_switch.py", line 360, in show_mode_switch
+    with open(
+         ^^^^^
+TypeError: expected str, bytes or os.PathLike object, not tuple
+2026-07-30 19:56:57,638 | INFO | database.py | __init__ | Initializing database.
+2026-07-30 19:57:13,816 | INFO | news_fetcher.py | fetch_news | Fetching 10 'Artificial Intelligence' news articles.
+2026-07-30 19:57:20,624 | INFO | news_fetcher.py | fetch_news | Fetched 10 news articles.
+2026-07-30 19:57:21,354 | INFO | summarizer.py | generate | Generating newsletter using Groq.
+2026-07-30 19:57:28,398 | INFO | summarizer.py | generate | Newsletter generated successfully.
+2026-07-30 19:57:28,398 | INFO | summarizer.py | _clean_response | Newsletter cleaned successfully.
+2026-07-30 19:57:41,695 | INFO | pdf_generator.py | generate | PDF generated successfully: C:\Users\mahes\Desktop\DATA sceience\Agentic AI\Agentic AI projects\AI-Tech-News\generated\pdfs\newsletter_20260730_195741.pdf
+2026-07-30 19:57:41,709 | INFO | database.py | save_newsletter | Newsletter saved to database.
+2026-07-30 20:38:50,575 | INFO | database.py | __init__ | Initializing database.
+2026-07-30 20:39:07,162 | INFO | news_fetcher.py | fetch_news | Fetching 10 'Artificial Intelligence' news articles.
+2026-07-30 20:39:11,254 | INFO | news_fetcher.py | fetch_news | Fetched 10 news articles.
+2026-07-30 20:39:11,897 | INFO | summarizer.py | generate | Generating newsletter using Groq.
+2026-07-30 20:39:19,379 | INFO | summarizer.py | generate | Newsletter generated successfully.
+2026-07-30 20:39:19,379 | INFO | summarizer.py | _clean_response | Newsletter cleaned successfully.
+2026-07-30 20:39:47,274 | INFO | pdf_generator.py | generate | PDF generated successfully: C:\Users\mahes\Desktop\DATA sceience\Agentic AI\Agentic AI projects\AI-Tech-News\generated\pdfs\newsletter_20260730_203947.pdf
+2026-07-30 20:39:47,287 | INFO | database.py | save_newsletter | Newsletter saved to database.
+2026-07-30 21:11:16,151 | INFO | database.py | __init__ | Initializing database.
+2026-07-30 21:13:01,453 | INFO | scheduler.py | update_schedule | Scheduler updated to 16:06.
+2026-07-30 21:13:01,504 | INFO | scheduler.py | start | Automatic scheduler started at 16:06.
+2026-07-30 21:13:06,729 | INFO | scheduler.py | stop | Automatic Scheduler Stopped. 
+2026-07-30 21:13:14,367 | INFO | news_fetcher.py | fetch_news | Fetching 10 'Artificial Intelligence' news articles.
+2026-07-30 21:13:22,393 | INFO | news_fetcher.py | fetch_news | Fetched 10 news articles.
+2026-07-30 21:13:23,013 | INFO | summarizer.py | generate | Generating newsletter using Groq.
+2026-07-30 21:13:31,523 | INFO | summarizer.py | generate | Newsletter generated successfully.
+2026-07-30 21:13:31,524 | INFO | summarizer.py | _clean_response | Newsletter cleaned successfully.
+2026-07-30 21:16:05,876 | INFO | pdf_generator.py | generate | PDF generated successfully: C:\Users\mahes\Desktop\DATA sceience\Agentic AI\Agentic AI projects\AI-Tech-News\generated\pdfs\newsletter_20260730_211605.pdf
+2026-07-30 21:16:05,888 | INFO | database.py | save_newsletter | Newsletter saved to database.
+2026-07-30 21:22:43,314 | INFO | database.py | __init__ | Initializing database.
+2026-07-30 21:22:59,630 | INFO | news_fetcher.py | fetch_news | Fetching 10 'Artificial Intelligence' news articles.
+2026-07-30 21:23:01,360 | INFO | news_fetcher.py | fetch_news | Fetched 10 news articles.
+2026-07-30 21:23:02,005 | INFO | summarizer.py | generate | Generating newsletter using Groq.
+2026-07-30 21:23:10,378 | INFO | summarizer.py | generate | Newsletter generated successfully.
+2026-07-30 21:23:10,378 | INFO | summarizer.py | _clean_response | Newsletter cleaned successfully.
+2026-07-30 21:23:24,516 | INFO | pdf_generator.py | generate | PDF generated successfully: C:\Users\mahes\Desktop\DATA sceience\Agentic AI\Agentic AI projects\AI-Tech-News\generated\pdfs\newsletter_20260730_212324.pdf
+2026-07-30 21:23:24,527 | INFO | database.py | save_newsletter | Newsletter saved to database.
+2026-07-30 21:35:33,348 | INFO | database.py | __init__ | Initializing database.
+2026-07-30 21:36:23,339 | INFO | news_fetcher.py | fetch_news | Fetching 10 'Artificial Intelligence' news articles.
+2026-07-30 21:36:25,329 | INFO | news_fetcher.py | fetch_news | Fetched 10 news articles.
+2026-07-30 21:36:25,956 | INFO | summarizer.py | generate | Generating newsletter using Groq.
+2026-07-30 21:36:32,852 | INFO | summarizer.py | generate | Newsletter generated successfully.
+2026-07-30 21:36:32,852 | INFO | summarizer.py | _clean_response | Newsletter cleaned successfully.
+2026-07-30 21:36:38,667 | INFO | pdf_generator.py | generate | PDF generated successfully: C:\Users\mahes\Desktop\DATA sceience\Agentic AI\Agentic AI projects\AI-Tech-News\generated\pdfs\newsletter_20260730_213638.pdf
+2026-07-30 21:36:38,679 | INFO | database.py | save_newsletter | Newsletter saved to database.
+2026-07-30 21:36:42,780 | INFO | email_sender.py | send_email | Sending email to ravishankarr925@gmail.com
+2026-07-30 21:36:47,324 | INFO | email_sender.py | send_email | Email sent successfully to ravishankarr925@gmail.com
+2026-07-30 21:36:47,332 | INFO | email_sender.py | send_email | Sending email to pavantkkumar05@gmail.com
+2026-07-30 21:36:51,307 | INFO | email_sender.py | send_email | Email sent successfully to pavantkkumar05@gmail.com
+2026-07-30 21:36:51,314 | INFO | email_sender.py | send_email | Sending email to maheshmsgowda5555@gmail.com
+2026-07-30 21:36:54,995 | INFO | email_sender.py | send_email | Email sent successfully to maheshmsgowda5555@gmail.com
+2026-07-30 21:36:55,001 | INFO | email_sender.py | send_email | Sending email to vfvrrvrb@gmail.com
+2026-07-30 21:36:58,861 | INFO | email_sender.py | send_email | Email sent successfully to vfvrrvrb@gmail.com
+2026-07-30 21:36:58,868 | INFO | email_sender.py | send_email | Sending email to sdcderfere@gma.com
+2026-07-30 21:37:04,824 | INFO | email_sender.py | send_email | Email sent successfully to sdcderfere@gma.com
+2026-07-30 21:37:04,830 | INFO | email_sender.py | send_email | Sending email to sdcderfere@gai.com
+2026-07-30 21:37:09,166 | INFO | email_sender.py | send_email | Email sent successfully to sdcderfere@gai.com
+2026-07-30 21:37:09,171 | INFO | email_sender.py | send_email | Sending email to maheshmsgowdwefefrtgtrhtyhtyhta5555@gmail.com
+2026-07-30 21:37:12,914 | INFO | email_sender.py | send_email | Email sent successfully to maheshmsgowdwefefrtgtrhtyhtyhta5555@gmail.com
+2026-07-30 21:37:12,921 | INFO | email_sender.py | send_email | Sending email to dbdjvbdssvd@gmail.com
+2026-07-30 21:37:17,260 | INFO | email_sender.py | send_email | Email sent successfully to dbdjvbdssvd@gmail.com
+2026-07-30 21:38:51,616 | INFO | scheduler.py | update_schedule | Scheduler updated to 21:40.
+2026-07-30 21:38:51,664 | INFO | scheduler.py | start | Automatic scheduler started at 21:40.
+2026-07-30 21:49:45,720 | INFO | scheduler.py | update_schedule | Scheduler updated to 21:52.
+2026-07-30 21:52:00,016 | INFO | scheduler.py | send_daily_newsletter | Running Scheduled Newsletter Job...
+2026-07-30 21:52:00,027 | INFO | scheduler.py | send_daily_newsletter | Topic: Artificial Intelligence
+2026-07-30 21:52:00,027 | INFO | scheduler.py | send_daily_newsletter | Articles: 8
+2026-07-30 21:52:00,027 | INFO | news_fetcher.py | fetch_news | Fetching 8 'Artificial Intelligence' news articles.
+2026-07-30 21:52:04,637 | INFO | news_fetcher.py | fetch_news | Fetched 8 news articles.
+2026-07-30 21:52:05,157 | INFO | summarizer.py | generate | Generating newsletter using Groq.
+2026-07-30 21:52:12,321 | INFO | summarizer.py | generate | Newsletter generated successfully.
+2026-07-30 21:52:12,321 | INFO | summarizer.py | _clean_response | Newsletter cleaned successfully.
+2026-07-30 21:52:12,439 | INFO | pdf_generator.py | generate | PDF generated successfully: C:\Users\mahes\Desktop\DATA sceience\Agentic AI\Agentic AI projects\AI-Tech-News\generated\pdfs\newsletter_20260730_215212.pdf
+2026-07-30 21:52:12,449 | INFO | database.py | save_newsletter | Newsletter saved to database.
+2026-07-30 21:52:12,589 | INFO | email_sender.py | send_email | Sending email to ravishankarr925@gmail.com
+2026-07-30 21:52:17,624 | INFO | email_sender.py | send_email | Email sent successfully to ravishankarr925@gmail.com
+2026-07-30 21:52:17,625 | INFO | scheduler.py | send_daily_newsletter | Email Sent : ravishankarr925@gmail.com
+2026-07-30 21:52:17,630 | INFO | email_sender.py | send_email | Sending email to pavantkkumar05@gmail.com
+2026-07-30 21:52:22,045 | INFO | email_sender.py | send_email | Email sent successfully to pavantkkumar05@gmail.com
+2026-07-30 21:52:22,045 | INFO | scheduler.py | send_daily_newsletter | Email Sent : pavantkkumar05@gmail.com
+2026-07-30 21:52:22,048 | INFO | email_sender.py | send_email | Sending email to maheshmsgowda5555@gmail.com
+2026-07-30 21:52:26,467 | INFO | email_sender.py | send_email | Email sent successfully to maheshmsgowda5555@gmail.com
+2026-07-30 21:52:26,467 | INFO | scheduler.py | send_daily_newsletter | Email Sent : maheshmsgowda5555@gmail.com
+2026-07-30 21:52:26,471 | INFO | email_sender.py | send_email | Sending email to vfvrrvrb@gmail.com
+2026-07-30 21:52:30,339 | INFO | email_sender.py | send_email | Email sent successfully to vfvrrvrb@gmail.com
+2026-07-30 21:52:30,340 | INFO | scheduler.py | send_daily_newsletter | Email Sent : vfvrrvrb@gmail.com
+2026-07-30 21:52:30,344 | INFO | email_sender.py | send_email | Sending email to sdcderfere@gma.com
+2026-07-30 21:52:34,572 | INFO | email_sender.py | send_email | Email sent successfully to sdcderfere@gma.com
+2026-07-30 21:52:34,572 | INFO | scheduler.py | send_daily_newsletter | Email Sent : sdcderfere@gma.com
+2026-07-30 21:52:34,575 | INFO | email_sender.py | send_email | Sending email to sdcderfere@gai.com
+2026-07-30 21:52:38,921 | INFO | email_sender.py | send_email | Email sent successfully to sdcderfere@gai.com
+2026-07-30 21:52:38,921 | INFO | scheduler.py | send_daily_newsletter | Email Sent : sdcderfere@gai.com
+2026-07-30 21:52:38,925 | INFO | email_sender.py | send_email | Sending email to maheshmsgowdwefefrtgtrhtyhtyhta5555@gmail.com
+2026-07-30 21:52:42,729 | INFO | email_sender.py | send_email | Email sent successfully to maheshmsgowdwefefrtgtrhtyhtyhta5555@gmail.com
+2026-07-30 21:52:42,730 | INFO | scheduler.py | send_daily_newsletter | Email Sent : maheshmsgowdwefefrtgtrhtyhtyhta5555@gmail.com
+2026-07-30 21:52:42,733 | INFO | email_sender.py | send_email | Sending email to dbdjvbdssvd@gmail.com
+2026-07-30 21:52:47,236 | INFO | email_sender.py | send_email | Email sent successfully to dbdjvbdssvd@gmail.com
+2026-07-30 21:52:47,236 | INFO | scheduler.py | send_daily_newsletter | Email Sent : dbdjvbdssvd@gmail.com
+2026-07-30 21:52:47,402 | INFO | scheduler.py | send_daily_newsletter | Scheduler completed. Status=Success, Sent=8, Failed=0
+2026-07-31 08:02:26,130 | INFO | database.py | __init__ | Initializing database.
+2026-07-31 08:02:26,266 | INFO | scheduler.py | update_schedule | Scheduler updated to 21:52.
+2026-07-31 08:02:26,315 | INFO | scheduler.py | start | Automatic scheduler started at 21:52.
+2026-07-31 08:02:37,992 | INFO | database.py | __init__ | Initializing database.
+2026-07-31 08:02:38,012 | INFO | scheduler.py | update_schedule | Scheduler updated to 21:52.
+2026-07-31 08:02:38,047 | INFO | scheduler.py | start | Automatic scheduler started at 21:52.
+2026-07-31 08:07:58,639 | INFO | news_fetcher.py | fetch_news | Fetching 5 'Artificial Intelligence' news articles.
+2026-07-31 08:08:02,055 | INFO | news_fetcher.py | fetch_news | Fetched 5 news articles.
+2026-07-31 08:08:02,718 | INFO | summarizer.py | generate | Generating newsletter using Groq.
+2026-07-31 08:08:08,230 | INFO | summarizer.py | generate | Newsletter generated successfully.
+2026-07-31 08:08:08,231 | INFO | summarizer.py | _clean_response | Newsletter cleaned successfully.
+2026-07-31 08:08:40,934 | INFO | news_fetcher.py | fetch_news | Fetching 5 'Artificial Intelligence' news articles.
+2026-07-31 08:08:42,193 | INFO | news_fetcher.py | fetch_news | Fetched 5 news articles.
+2026-07-31 08:08:42,695 | INFO | summarizer.py | generate | Generating newsletter using Groq.
+2026-07-31 08:08:46,777 | INFO | summarizer.py | generate | Newsletter generated successfully.
+2026-07-31 08:08:46,777 | INFO | summarizer.py | _clean_response | Newsletter cleaned successfully.
+2026-07-31 08:08:54,872 | INFO | pdf_generator.py | generate | PDF generated successfully: C:\Users\mahes\Desktop\DATA sceience\Agentic AI\Agentic AI projects\AI-Tech-News\generated\pdfs\newsletter_20260731_080854.pdf
+2026-07-31 08:08:54,884 | INFO | database.py | save_newsletter | Newsletter saved to database.
+2026-07-31 08:08:59,488 | INFO | email_sender.py | send_email | Sending email to ravishankarr925@gmail.com
+2026-07-31 08:09:04,080 | INFO | email_sender.py | send_email | Email sent successfully to ravishankarr925@gmail.com
+2026-07-31 08:09:35,527 | INFO | email_sender.py | send_email | Sending email to ravishankarr925@gmail.com
+2026-07-31 08:09:39,335 | INFO | email_sender.py | send_email | Email sent successfully to ravishankarr925@gmail.com
+2026-07-31 08:09:39,342 | INFO | email_sender.py | send_email | Sending email to pavantkkumar05@gmail.com
+2026-07-31 08:09:42,921 | INFO | email_sender.py | send_email | Email sent successfully to pavantkkumar05@gmail.com
+2026-07-31 08:09:42,927 | INFO | email_sender.py | send_email | Sending email to maheshmsgowda5555@gmail.com
+2026-07-31 08:09:46,744 | INFO | email_sender.py | send_email | Email sent successfully to maheshmsgowda5555@gmail.com
+2026-07-31 08:09:46,749 | INFO | email_sender.py | send_email | Sending email to vfvrrvrb@gmail.com
+2026-07-31 08:09:50,557 | INFO | email_sender.py | send_email | Email sent successfully to vfvrrvrb@gmail.com
+2026-07-31 08:10:35,953 | INFO | database.py | __init__ | Initializing database.
+2026-07-31 08:10:35,973 | INFO | scheduler.py | update_schedule | Scheduler updated to 21:52.
+2026-07-31 08:10:36,023 | INFO | scheduler.py | start | Automatic scheduler started at 21:52.
+2026-07-31 10:27:15,957 | INFO | database.py | __init__ | Initializing database.
+2026-07-31 10:27:15,957 | INFO | database.py | __init__ | Initializing database.
+2026-07-31 10:27:16,152 | INFO | scheduler.py | update_schedule | Scheduler updated to 21:52.
+2026-07-31 10:27:16,152 | INFO | scheduler.py | update_schedule | Scheduler updated to 21:52.
+2026-07-31 10:27:16,218 | INFO | scheduler.py | start | Automatic scheduler started at 21:52.
+2026-07-31 10:27:16,233 | INFO | scheduler.py | start | Automatic scheduler started at 21:52.
+2026-07-31 10:27:52,202 | INFO | database.py | __init__ | Initializing database.
+2026-07-31 10:27:52,217 | INFO | scheduler.py | update_schedule | Scheduler updated to 21:52.
+2026-07-31 10:27:52,270 | INFO | scheduler.py | start | Automatic scheduler started at 21:52.
+2026-07-31 10:28:17,150 | INFO | database.py | __init__ | Initializing database.
+2026-07-31 10:28:17,188 | INFO | scheduler.py | update_schedule | Scheduler updated to 21:52.
+2026-07-31 10:28:17,240 | INFO | scheduler.py | start | Automatic scheduler started at 21:52.

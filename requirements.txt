@@ -1,0 +1,46 @@
+# =====================================
+# AI Tech News Generator
+# Production Requirements
+# =====================================
+
+# Web Framework
+streamlit>=1.48.0
+streamlit-autorefresh>=1.0.1
+
+# AI
+groq>=1.6.0
+
+# News Search
+tavily-python>=0.7.26
+
+# Database
+sqlalchemy>=2.0.51
+
+# Scheduler
+APScheduler>=3.11.3
+tzlocal>=5.3.1
+
+# PDF Generation
+reportlab>=4.4.3
+
+# Environment Variables
+python-dotenv>=1.2.2
+
+# HTTP Requests
+requests>=2.32.4
+
+# Data Processing
+pandas>=2.3.2
+
+# HTML Parsing
+beautifulsoup4>=4.13.4
+lxml>=6.0.0
+
+# Email Validation
+email-validator>=2.3.0
+
+# Retry Logic
+tenacity>=9.1.2
+
+# Date Utilities
+python-dateutil>=2.9.0.post0
