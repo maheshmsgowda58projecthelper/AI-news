@@ -31,12 +31,6 @@ def show_login_page():
     st.info(
         "Administrator access only."
     )
-    st.info(
-        "Demo Project: Contact the developer if you need administrator access."
-    )
-    st.caption(
-        "User Name : Admin1234 , Password : Admin@1234"
-    )
 
     st.divider()
 
